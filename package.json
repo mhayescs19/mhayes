@@ -1,0 +1,27 @@
+{
+  "name": "mhayes",
+  "version": "1.0.0",
+  "description": "My personal developer CLI for skills, workflows, and configs. Shared freely. Open for anyone.",
+  "keywords": [
+    "cli",
+    "toolkit",
+    "skills",
+    "tools",
+    "developer-tools"
+  ],
+  "homepage": "https://github.com/mhayescs19/mhayes#readme",
+  "bugs": {
+    "url": "https://github.com/mhayescs19/mhayes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mhayescs19/mhayes.git"
+  },
+  "license": "ISC",
+  "author": "Michael Hayes",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
